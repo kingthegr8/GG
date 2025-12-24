@@ -1,2 +1,3 @@
 # GG
 This is my first repo.
+I will be uploading projects from now on...
